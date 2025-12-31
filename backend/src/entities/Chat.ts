@@ -20,8 +20,7 @@ import {
     id!: string;
   
     @Column({
-      type: 'enum',
-      enum: ChatType,
+      type: 'varchar',
     })
     type!: ChatType;
   

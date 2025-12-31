@@ -45,8 +45,7 @@ import {
     reporterId!: string;
   
     @Column({
-      type: 'enum',
-      enum: ReportReason,
+      type: 'varchar',
     })
     reason!: ReportReason;
   
@@ -54,8 +53,7 @@ import {
     additionalComment?: string;
   
     @Column({
-      type: 'enum',
-      enum: ReportStatus,
+      type: 'varchar',
       default: ReportStatus.PENDING,
     })
     status!: ReportStatus;

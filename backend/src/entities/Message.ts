@@ -38,8 +38,7 @@ export class Message {
   chatId!: string;
 
   @Column({
-    type: 'enum',
-    enum: MessageType,
+    type: 'varchar',
     default: MessageType.TEXT,
   })
   type!: MessageType;

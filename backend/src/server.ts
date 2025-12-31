@@ -1,7 +1,9 @@
 import 'reflect-metadata';
+import dotenv from 'dotenv';
+dotenv.config();
+
 import express from 'express';
 import cors from 'cors';
-import dotenv from 'dotenv';
 import { createServer } from 'http';
 import { AppDataSource } from './config/database';
 import { initializeSocketServer } from './socket/socketServer';
@@ -12,8 +14,6 @@ import authRoutes from './routes/authRoutes';
 import chatRoutes from './routes/chatRoutes';
 import messageRoutes from './routes/messageRoutes';
 import reportRoutes from './routes/reportRoutes';
-
-dotenv.config();
 
 const app = express();
 const httpServer = createServer(app);

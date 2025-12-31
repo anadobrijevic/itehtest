@@ -6,6 +6,7 @@ import { AppDataSource } from '../config/database';
 import { User } from '../entities/User';
 export const register = async (req: Request, res: Response) => {
     try {
+        console.log('📝 Register request received:', req.body);
         const { email, password, firstName, lastName } = req.body;
         const userRepository = AppDataSource.getRepository(User);
 

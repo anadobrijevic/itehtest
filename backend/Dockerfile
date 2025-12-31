@@ -6,8 +6,8 @@ WORKDIR /app
 # Kopiranje package fajlova
 COPY package*.json ./
 
-# Instalacija svih dependencies (uključujući TS kompajler)
-RUN npm ci
+# Instalacija svih dependencies (brže nego npm ci)
+RUN npm install --legacy-peer-deps
 
 # Kopiranje ostatka aplikacije
 COPY . .

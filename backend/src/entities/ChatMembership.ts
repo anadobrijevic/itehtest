@@ -35,8 +35,7 @@ import {
     chatId!: string;
   
     @Column({
-      type: 'enum',
-      enum: MemberRole,
+      type: 'varchar',
       default: MemberRole.MEMBER,
     })
     role!: MemberRole;
